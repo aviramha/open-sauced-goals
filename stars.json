@@ -31,21 +31,21 @@
   },
   {
     "full_name": "pydantic/monty",
-    "stargazers_count": 9216,
-    "open_issues_count": 258,
-    "forks_count": 525
+    "stargazers_count": 9242,
+    "open_issues_count": 266,
+    "forks_count": 530
   },
   {
     "full_name": "zizmorcore/zizmor",
-    "stargazers_count": 7223,
-    "open_issues_count": 180,
-    "forks_count": 293
+    "stargazers_count": 7243,
+    "open_issues_count": 179,
+    "forks_count": 296
   },
   {
     "full_name": "manaflow-ai/cmux",
-    "stargazers_count": 29049,
-    "open_issues_count": 12937,
-    "forks_count": 2721
+    "stargazers_count": 29088,
+    "open_issues_count": 13883,
+    "forks_count": 2724
   },
   {
     "full_name": "metalbear-co/sandcastle",
@@ -61,9 +61,9 @@
   },
   {
     "full_name": "cheat-engine/cheat-engine",
-    "stargazers_count": 19556,
-    "open_issues_count": 1322,
-    "forks_count": 2895
+    "stargazers_count": 19568,
+    "open_issues_count": 1321,
+    "forks_count": 2898
   },
   {
     "full_name": "moshebe/gebug",
@@ -73,25 +73,25 @@
   },
   {
     "full_name": "googleapis/google-cloud-rust",
-    "stargazers_count": 976,
-    "open_issues_count": 231,
+    "stargazers_count": 977,
+    "open_issues_count": 224,
     "forks_count": 172
   },
   {
     "full_name": "cloudflare/capnweb",
-    "stargazers_count": 4048,
-    "open_issues_count": 44,
-    "forks_count": 157
+    "stargazers_count": 4050,
+    "open_issues_count": 45,
+    "forks_count": 156
   },
   {
     "full_name": "apple/containerization",
-    "stargazers_count": 9039,
-    "open_issues_count": 133,
+    "stargazers_count": 9047,
+    "open_issues_count": 131,
     "forks_count": 424
   },
   {
     "full_name": "brizzai/auto-mcp",
-    "stargazers_count": 194,
+    "stargazers_count": 195,
     "open_issues_count": 22,
     "forks_count": 23
   },
@@ -115,19 +115,19 @@
   },
   {
     "full_name": "HolmesGPT/holmesgpt",
-    "stargazers_count": 4032,
-    "open_issues_count": 507,
-    "forks_count": 613
+    "stargazers_count": 4054,
+    "open_issues_count": 512,
+    "forks_count": 619
   },
   {
     "full_name": "odoo/odoo",
-    "stargazers_count": 56244,
-    "open_issues_count": 11390,
-    "forks_count": 34471
+    "stargazers_count": 56317,
+    "open_issues_count": 11630,
+    "forks_count": 34486
   },
   {
     "full_name": "saphyr-rs/saphyr",
-    "stargazers_count": 341,
+    "stargazers_count": 342,
     "open_issues_count": 26,
     "forks_count": 59
   },
@@ -140,7 +140,7 @@
   {
     "full_name": "dimkr/tootik",
     "stargazers_count": 212,
-    "open_issues_count": 20,
+    "open_issues_count": 21,
     "forks_count": 8
   },
   {
@@ -157,15 +157,15 @@
   },
   {
     "full_name": "chartdb/chartdb",
-    "stargazers_count": 23194,
-    "open_issues_count": 160,
-    "forks_count": 1531
+    "stargazers_count": 23206,
+    "open_issues_count": 163,
+    "forks_count": 1536
   },
   {
     "full_name": "jj-vcs/jj",
-    "stargazers_count": 32709,
-    "open_issues_count": 1267,
-    "forks_count": 1307
+    "stargazers_count": 32746,
+    "open_issues_count": 1276,
+    "forks_count": 1318
   },
   {
     "full_name": "eshelyaron/kubed",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "celery/kombu",
-    "stargazers_count": 3159,
-    "open_issues_count": 245,
+    "stargazers_count": 3158,
+    "open_issues_count": 246,
     "forks_count": 1119
   }
 ]
